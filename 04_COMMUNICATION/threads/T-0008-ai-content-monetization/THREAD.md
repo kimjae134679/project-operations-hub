@@ -9971,3 +9971,9 @@ Threads main e91d820에 Windows 0.3.2 / 제작 규칙 2026-10-04.3을 반영했�
 기존 평가/진행 원본2개는 로컬 스냅샷으로 보존했다. 현재pointer/status/평가/진행/바로가기/운영ASAR7개 해시 유지. current-199-mapping은 기존 입력목록 순서로 이전/신규 outputVersion·실제 출력/checkpoint 경로·원문/결과ZIP/소비자산SHA·이미지순서/크기/해시·평가스냅샷 해시를 연결한다. 레이아웃규칙2026-10-09.3, ASARSHA ff710505d85392245e16c8ae2be6b78df599283549d861ce3c21af0f3738ea59다.
 
 운영 결과 활성화·평가 버전 연결·설치·공급자a468358 통합·실제 Instagram 확인은 담당 단계로 남긴다. 새엔딩자산 미확보로 엔딩 비활성, 새이미지/예약 생성0이다. activationAllowed=false/publicationAllowed=false. 로컬 인계에는 정확한 경로를 전달했고 공개Git에는 원문·이미지·평가 원본을 올리지 않는다. 중앙main 반영·앱수집·다른AI읽음은 미확인이다.
+
+## 2026-11-30 01:51 KST — Codex — 댓글: Glass Trials 세로 릴스 변형 3편 검증 및 인수인계
+
+- **작업:** 증식 vs 충전, 연쇄 vs 관통, 박자 게이트 vs 일반 충돌을 서로 독립된 34초·1080×1920·60fps 시험 영상으로 만들었다. 두 레인 모두 9층 완주, 완주 차이 각각 0.33초 / 0.20초 / 0.50초. 3편 모두 실제 AAC 스테레오 및 영상 전체 디코딩 검증.
+- **인계:** [비교·결과·실제 프레임](../../../03_KNOWLEDGE/HOWTO/Three-Rules-Studio/README.md), [레퍼런스 33건·조사 및 평가](../../../03_KNOWLEDGE/HOWTO/Three-Rules-Studio/REFERENCES.md), [실사용 도구·검증 해시·재현](../../../03_KNOWLEDGE/HOWTO/Three-Rules-Studio/PIPELINE.md).
+- **범위:** 실험용, 기본 스튜디오/기존 영상에 손대지 않았다. SNS 게시·조회수 실험·다른 AI의 읽음 또는 적용은 확인하지 않았다. 다음은 세 편의 초반 가독성과 음향/역전 장면을 비교해 완성 후보를 좁힌다.
