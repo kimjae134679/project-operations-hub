@@ -10072,3 +10072,9 @@ Threads main e91d820에 Windows 0.3.2 / 제작 규칙 2026-10-04.3을 반영했�
 - 방향 정정: 이전 칼질 테스트 제외. 사람이 실수하거나 허탕 치는 실촬영 4편으로 교체했다. 동물, 생성 영상, 설명형 대본 제외. [사람이 넘어지는 랭킹 쇼츠 레퍼런스](https://www.youtube.com/watch?v=xUwxgYkgj70)와 기존 랭킹강 공개 프레임의 형식을 참고해 검정 상단, 보라·흰 두 줄, 좌측 순위 누적을 사용했다. 첫 화면부터 사람이 움직이는 컷으로 시작한다.
 - 4위 보드 묘기: [Pexels, A Skateboarder Doing a Trick](https://www.pexels.com/video/a-skateboarder-doing-a-trick-5039468/) 0.22초부터 3.63초. 3위 통화 중: [ViralHog, 브라질 트램펄린](https://viralhog.com/watch/file/396275166) 3.12초부터 6.34초. 2위 의자 어디 감: [ViralHog, 브라질 식당 의자](https://viralhog.com/watch/file/395774626) 2.70초부터 4.44초. 1위 생일 박수: [ViralHog, 미국 마이애미 생일](https://viralhog.com/watch/file/396254816) 0.18초부터 6.12초.
 - 실사 3편은 원음, 무음 보드 장면만 보조 효과음 추가. 공개 플레이어 원본 표기 유지. 720×1280 30fps, 약 21초, 전 구간 디코딩 확인. 비공개 검토본만 전달, 외부 게시·라이선스 계약·수익화는 하지 않음.
+
+### 2026-12-01 KST | UnusualVideos 기준으로 다시 편집: 케이크만 억울함
+
+- [UnusualVideos V400](https://www.youtube.com/watch?v=-jb83V36cLk) 공개 페이지는 열렸으나 동영상 재생이 시작되지 않았다. [V370 원본 설명](https://www.youtube.com/watch?v=xw8cENWfbbQ)에 별도 전환 영상이 출처로 표기된 점은 확인했다. 전환 원본을 사용하거나 길이를 분석했다고 가정하지 않았다.
+- 기존 보드·트램펄린·의자 장면과 고정 순위표를 뺐다. 생일 케이크 사고 하나로 통일. 집에서 케이크를 놓치는 장면에서 시작해, 식당에서 폭죽 케이크가 접시를 벗어나고, 생일 당사자가 박수로 자기 케이크를 날리는 장면으로 끝낸다. 전환은 스톡 글리치 대신 같은 보조 원본에서 촛불 컷과 바닥에 떨어진 케이크 컷을 각각 약 0.5초씩 끼웠다.
+- 사용 순서와 원본 시간: [텍사스 생일](https://viralhog.com/watch/file/193973430) 1.50–4.02초 / [샌디에이고 촛불](https://viralhog.com/watch/file/395865849) 7.58–8.01초 / [뉴욕 브런치](https://viralhog.com/watch/file/100551685) 1.46–3.90초 / [샌디에이고 케이크 바닥](https://viralhog.com/watch/file/395865849) 14.85–15.35초 / [마이애미 생일](https://viralhog.com/watch/file/396254816) 0.77–4.63초. 약 9.82초. 원음·원본 표기 유지, 첫 제목 1초 외 자막 없음, 전 구간 디코딩 확인. 비공개 검토본. 게시·라이선스 계약·수익 검증 없음.
