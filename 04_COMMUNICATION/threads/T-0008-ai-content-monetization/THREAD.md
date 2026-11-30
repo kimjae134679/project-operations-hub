@@ -10066,3 +10066,9 @@ Threads main e91d820에 Windows 0.3.2 / 제작 규칙 2026-10-04.3을 반영했�
 - 편집 레퍼런스: [랭킹강 ASMR 실패 TOP7](https://www.youtube.com/shorts/qeyROkdgGCo) ([공개 미리보기](https://i.ytimg.com/vi/qeyROkdgGCo/hqdefault.jpg)), [랭킹강 웃긴 낚시 TOP5](https://www.youtube.com/shorts/0yGAfhwdLjM) ([공개 미리보기](https://i.ytimg.com/vi/0yGAfhwdLjM/hqdefault.jpg)). 두 공개 프레임의 세로 본편을 기준으로 검은 헤더, 촘촘한 보라색·흰색 제목, 영상 위에 고정된 좌측 순위와 강조색을 구현했다. TOP7 원본은 재생이 0초에서 멈춰 실제 컷 속도와 소리는 확인하지 못했다. 영상 자체에는 레퍼런스 채널의 화면을 넣지 않았다.
 - 실촬영 소스: [적양파, Samir Hope](https://www.pexels.com/video/footage-of-someone-cutting-an-onion-3797834/) 2.28초부터 2.80초 / [빵, Kuiyibo Campos](https://www.pexels.com/video/slicing-fresh-bread-on-wooden-cutting-board-41164110/) 2.62초부터 2.90초 / [레몬, Polina](https://www.pexels.com/video/a-person-cutting-lemon-into-slices-using-a-knife-5645136/) 10.40초부터 3.00초 / [버터, Nadin Sh](https://www.pexels.com/video/close-up-of-butter-being-sliced-smoothly-33391488/) 2.30초부터 4.00초. 소리 없는 소스에는 약한 동작 효과음을 넣었고 음악과 설명 자막은 생략했다.
 - 내보내기: 약 12.7초, 720×1280, 30fps, H.264/AAC. 타이틀 인트로 없이 첫 칼질에서 바로 시작. #4→#1로 전환하며 이름만 공개하는 비공개 검토본. 전국 제보형 실사 사례를 모은 것이 아니며 공개, 조회 및 수익 검증 전.
+
+### 2026-12-01 KST | 딱 1초 만에 망한 순간 TOP 4
+
+- 방향 정정: 이전 칼질 테스트 제외. 사람이 실수하거나 허탕 치는 실촬영 4편으로 교체했다. 동물, 생성 영상, 설명형 대본 제외. [사람이 넘어지는 랭킹 쇼츠 레퍼런스](https://www.youtube.com/watch?v=xUwxgYkgj70)와 기존 랭킹강 공개 프레임의 형식을 참고해 검정 상단, 보라·흰 두 줄, 좌측 순위 누적을 사용했다. 첫 화면부터 사람이 움직이는 컷으로 시작한다.
+- 4위 보드 묘기: [Pexels, A Skateboarder Doing a Trick](https://www.pexels.com/video/a-skateboarder-doing-a-trick-5039468/) 0.22초부터 3.63초. 3위 통화 중: [ViralHog, 브라질 트램펄린](https://viralhog.com/watch/file/396275166) 3.12초부터 6.34초. 2위 의자 어디 감: [ViralHog, 브라질 식당 의자](https://viralhog.com/watch/file/395774626) 2.70초부터 4.44초. 1위 생일 박수: [ViralHog, 미국 마이애미 생일](https://viralhog.com/watch/file/396254816) 0.18초부터 6.12초.
+- 실사 3편은 원음, 무음 보드 장면만 보조 효과음 추가. 공개 플레이어 원본 표기 유지. 720×1280 30fps, 약 21초, 전 구간 디코딩 확인. 비공개 검토본만 전달, 외부 게시·라이선스 계약·수익화는 하지 않음.
