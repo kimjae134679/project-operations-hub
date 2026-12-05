@@ -380,10 +380,10 @@ public partial class MainWindow : Window
     private async void CommunicationSync_Click(object sender, RoutedEventArgs e) => await _viewModel.SyncCommunicationAsync(true);
     private void OpenMultiplayerOperator_Click(object sender, RoutedEventArgs e)
     {
-        if (_viewModel.BlockOperation() || !_viewModel.CanReadLiveStatus || _viewModel.ManualAdmissionClosed) return;
+        if (_viewModel.BlockOperation() || !_viewModel.CanUseMultiplayerOperator) return;
         var existing = System.Windows.Application.Current.Windows.OfType<MultiplayerOperatorWindow>().FirstOrDefault();
         if (existing is not null) { existing.Activate(); return; }
-        new MultiplayerOperatorWindow(() => _viewModel.CanMutate && _viewModel.CanReadLiveStatus && !_viewModel.ManualAdmissionClosed) { Owner = this }.Show();
+        new MultiplayerOperatorWindow(() => _viewModel.CanUseMultiplayerOperator) { Owner = this }.Show();
     }
     private async void RefreshServer_Click(object sender, RoutedEventArgs e) { await _viewModel.RefreshRosterAsync(true); await _viewModel.RefreshServerAsync(true); }
     private async void OpenServerGuide_Click(object sender,RoutedEventArgs e) => await _viewModel.Documents.OpenAsync(_viewModel.ServerRootPath,Path.Combine(_viewModel.ServerRootPath,"프로젝트_사용안내.md"),"멀티의 신 서버");
