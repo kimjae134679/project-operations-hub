@@ -1,5 +1,7 @@
 # Project Operations Hub
 
+**2026-12-08 릴스 운영:** [LoopBreach 제작·자동 게시 인수인계](02_PROJECTS/LoopBreach/README.md) — PC 독립 실행, 31분 간격, 국가 조합 확장 및 영어 전용 검수.
+
 **2026-11-18 브릿지 유지보수:** [현재 PC 연결과 버전 구분](04_COMMUNICATION/remote-bridge/README.md). 3.2.2 로컬·비공개 중계와 실제 파일 왕복을 확인하고 최종 166개 검사 통과. 구버전 배치는 복구 가능하게 보관했다. 아래 11월 3일 항목은 당시 설치·검증 이력이다.
 
 **별도 새 도구:** [T3 Code 설치·사용과 실행 거부 범위](000_사용자용/02_프로그램/T3_Code_설치와_사용.md). Windows CLI/앱 설치·CLI 검사와 실제 서버/Codex/GUI/폰 미검증을 구분합니다.
