@@ -9,6 +9,7 @@ public sealed record RefreshSpeedOption(int Milliseconds, string Label);
 
 public sealed partial class MainViewModel
 {
+    public bool CanUseMultiplayerOperator => CanMutate && CanReadLiveStatus && !ManualAdmissionClosed;
     public static bool ShouldQueryServer(bool allowLiveQueries,bool disposed)=>allowLiveQueries && !disposed;
     public static bool ShouldWriteServerSummary(bool canMutate,bool temporary,bool automatic,bool knownRoot)
         => canMutate && !temporary && automatic && knownRoot;

@@ -185,7 +185,7 @@
     <Grid Margin="0,22,0,0"><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions>
      <Grid Margin="0,0,0,22"><Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
       <TextBlock x:Name="ServerHeading" Text="멀티의 신 서버" FontSize="28" FontWeight="SemiBold"/>
-      <TextBlock Grid.Column="1" Text="접속 상태 자동 확인" Foreground="{DynamicResource MutedBrush}" VerticalAlignment="Center"/>
+      <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center"><TextBlock Text="로컬 상태 조회" Foreground="{DynamicResource MutedBrush}" VerticalAlignment="Center" Margin="0,0,12,0"/><Button Content="운영 서버 제어" Click="OpenMultiplayerOperator_Click" IsEnabled="{Binding CanMutate}" AutomationProperties.Name="운영 서버 제어"/></StackPanel>
      </Grid>
      <Border Grid.Row="1" Background="{DynamicResource CardFace}" BorderBrush="{DynamicResource RimBrush}" BorderThickness="1" CornerRadius="14" Padding="16,12" Margin="0,0,0,20"><Grid><Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
       <TextBlock x:Name="RosterSpinner" Text="&#xE895;" FontFamily="Segoe Fluent Icons, Segoe MDL2 Assets" FontSize="18" Foreground="{DynamicResource AccentBrush}" Margin="0,0,12,0" VerticalAlignment="Center" services:RefreshMotion.Active="{Binding IsUpdatingRoster}" services:RefreshMotion.DurationMilliseconds="{Binding RefreshTurnMilliseconds}" services:RefreshMotion.ReduceMotion="{Binding ReduceMotion}" AutomationProperties.Name="접속자 갱신 표시"/>
